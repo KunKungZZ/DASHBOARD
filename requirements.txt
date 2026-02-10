@@ -1,4 +1,6 @@
 pulp
 matplotlib
+plotly
 pandas
 numpy
+altair
